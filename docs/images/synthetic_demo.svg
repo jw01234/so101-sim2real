@@ -1,0 +1,821 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+"http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="526.76pt" height="196.39pt" viewBox="0 0 526.76 196.39" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt} text{font-family: 'DejaVu Sans', Arial, Helvetica, sans-serif}</style>
+</defs>
+<g id="figure_1">
+<g id="patch_1">
+<path d="M 0 196.39
+L 526.76 196.39
+L 526.76 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+</g>
+<g id="axes_1">
+<g id="patch_2">
+<path d="M 57.28 162.19
+L 254.56 162.19
+L 254.56 48.68
+L 57.28 48.68
+z
+" style="fill: #ffffff"/>
+</g>
+<g id="matplotlib.axis_1">
+<g id="xtick_1">
+<g id="line2d_1">
+<defs>
+<path id="mb0462bf7db" d="M 0 0
+L 0 3.5
+" style="stroke: #000000; stroke-width: 0.8"/>
+</defs>
+<g>
+<use xlink:href="#mb0462bf7db" x="57.28" y="162.19" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_1">
+<text style="font-size: 7px; text-anchor: middle" x="57.28" y="174.51">0.0</text>
+</g>
+</g>
+<g id="xtick_2">
+<g id="line2d_2">
+<g>
+<use xlink:href="#mb0462bf7db" x="81.94" y="162.19" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_2">
+<text style="font-size: 7px; text-anchor: middle" x="81.94" y="174.51">0.5</text>
+</g>
+</g>
+<g id="xtick_3">
+<g id="line2d_3">
+<g>
+<use xlink:href="#mb0462bf7db" x="106.60" y="162.19" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_3">
+<text style="font-size: 7px; text-anchor: middle" x="106.60" y="174.51">1.0</text>
+</g>
+</g>
+<g id="xtick_4">
+<g id="line2d_4">
+<g>
+<use xlink:href="#mb0462bf7db" x="131.26" y="162.19" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_4">
+<text style="font-size: 7px; text-anchor: middle" x="131.26" y="174.51">1.5</text>
+</g>
+</g>
+<g id="xtick_5">
+<g id="line2d_5">
+<g>
+<use xlink:href="#mb0462bf7db" x="155.92" y="162.19" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_5">
+<text style="font-size: 7px; text-anchor: middle" x="155.92" y="174.51">2.0</text>
+</g>
+</g>
+<g id="xtick_6">
+<g id="line2d_6">
+<g>
+<use xlink:href="#mb0462bf7db" x="180.58" y="162.19" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_6">
+<text style="font-size: 7px; text-anchor: middle" x="180.58" y="174.51">2.5</text>
+</g>
+</g>
+<g id="xtick_7">
+<g id="line2d_7">
+<g>
+<use xlink:href="#mb0462bf7db" x="205.24" y="162.19" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_7">
+<text style="font-size: 7px; text-anchor: middle" x="205.24" y="174.51">3.0</text>
+</g>
+</g>
+<g id="xtick_8">
+<g id="line2d_8">
+<g>
+<use xlink:href="#mb0462bf7db" x="229.90" y="162.19" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_8">
+<text style="font-size: 7px; text-anchor: middle" x="229.90" y="174.51">3.5</text>
+</g>
+</g>
+<g id="xtick_9">
+<g id="line2d_9">
+<g>
+<use xlink:href="#mb0462bf7db" x="254.56" y="162.19" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_9">
+<text style="font-size: 7px; text-anchor: middle" x="254.56" y="174.51">4.0</text>
+</g>
+</g>
+<g id="text_10">
+<text style="font-size: 9px; text-anchor: middle" x="155.92" y="187.03">time in window (s)</text>
+</g>
+</g>
+<g id="matplotlib.axis_2">
+<g id="ytick_1">
+<g id="line2d_10">
+<defs>
+<path id="md613c998cd" d="M 0 0
+L -3.5 0
+" style="stroke: #000000; stroke-width: 0.8"/>
+</defs>
+<g>
+<use xlink:href="#md613c998cd" x="57.28" y="143.62" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_11">
+<text style="font-size: 7px; text-anchor: end" x="50.28" y="146.28">−45</text>
+</g>
+</g>
+<g id="ytick_2">
+<g id="line2d_11">
+<g>
+<use xlink:href="#md613c998cd" x="57.28" y="115.38" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_12">
+<text style="font-size: 7px; text-anchor: end" x="50.28" y="118.04">−40</text>
+</g>
+</g>
+<g id="ytick_3">
+<g id="line2d_12">
+<g>
+<use xlink:href="#md613c998cd" x="57.28" y="87.14" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_13">
+<text style="font-size: 7px; text-anchor: end" x="50.28" y="89.80">−35</text>
+</g>
+</g>
+<g id="ytick_4">
+<g id="line2d_13">
+<g>
+<use xlink:href="#md613c998cd" x="57.28" y="58.89" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_14">
+<text style="font-size: 7px; text-anchor: end" x="50.28" y="61.55">−30</text>
+</g>
+</g>
+<g id="text_15">
+<text style="font-size: 9px; text-anchor: middle" x="29.34" y="105.43" transform="rotate(-90 29.34 105.43)">shoulder lift angle (deg)</text>
+</g>
+</g>
+<g id="line2d_14">
+<path d="M 57.28 62.39
+L 58.26 60.29
+L 59.25 58.47
+L 60.24 57.00
+L 61.22 55.97
+L 62.21 55.42
+L 63.20 55.38
+L 64.18 55.98
+L 65.17 57.17
+L 66.15 58.98
+L 67.14 61.40
+L 68.13 64.41
+L 70.10 71.96
+L 71.09 76.28
+L 77.99 111.24
+L 79.96 121.30
+L 81.94 128.28
+L 82.92 131.03
+L 83.91 133.19
+L 84.90 134.80
+L 85.88 135.82
+L 86.87 136.30
+L 87.86 136.31
+L 88.84 135.79
+L 89.83 134.88
+L 90.82 133.62
+L 92.79 130.36
+L 97.72 121.23
+L 98.71 119.74
+L 99.69 118.45
+L 100.68 117.40
+L 101.67 116.59
+L 102.65 116.01
+L 103.64 115.66
+L 104.62 115.50
+L 105.61 115.48
+L 107.58 115.77
+L 109.56 116.14
+L 110.54 116.22
+L 111.53 116.18
+L 112.52 115.92
+L 113.50 115.44
+L 114.49 114.72
+L 115.48 113.72
+L 116.46 112.45
+L 117.45 110.91
+L 119.42 107.11
+L 121.39 102.57
+L 125.34 93.04
+L 127.31 89.10
+L 128.30 87.56
+L 129.29 86.37
+L 130.27 85.58
+L 131.26 85.21
+L 132.24 85.25
+L 133.23 85.79
+L 134.22 86.75
+L 135.20 88.13
+L 136.19 89.88
+L 137.18 91.97
+L 139.15 96.87
+L 143.09 107.49
+L 145.07 111.92
+L 146.05 113.64
+L 147.04 114.98
+L 148.03 115.87
+L 149.01 116.30
+L 150.00 116.28
+L 150.99 115.72
+L 151.97 114.72
+L 152.96 113.28
+L 153.95 111.45
+L 155.92 106.87
+L 160.85 93.78
+L 161.84 91.63
+L 162.82 89.77
+L 163.81 88.35
+L 164.80 87.39
+L 165.78 86.95
+L 166.77 87.02
+L 167.76 87.78
+L 168.74 88.92
+L 169.73 90.81
+L 170.71 93.11
+L 171.70 95.95
+L 173.67 102.83
+L 175.65 110.89
+L 180.58 131.94
+L 182.55 139.12
+L 183.54 142.22
+L 184.52 144.95
+L 185.51 147.29
+L 186.50 149.24
+L 187.48 150.80
+L 188.47 152.00
+L 189.46 152.87
+L 190.44 153.44
+L 191.43 153.76
+L 192.42 153.89
+L 193.40 153.89
+L 196.36 153.42
+L 197.35 153.19
+L 200.31 153.35
+L 202.28 153.93
+L 207.21 155.96
+L 208.20 156.11
+L 209.18 156.08
+L 210.17 155.71
+L 211.16 155.03
+L 212.14 153.96
+L 213.13 152.47
+L 214.12 150.51
+L 215.10 148.07
+L 216.09 145.14
+L 217.08 141.73
+L 219.05 133.52
+L 221.02 123.77
+L 223.98 107.40
+L 226.94 91.01
+L 228.91 81.29
+L 229.90 77.05
+L 230.89 73.31
+L 231.87 70.13
+L 232.86 67.53
+L 233.84 65.57
+L 234.83 64.24
+L 235.82 63.53
+L 236.80 63.39
+L 237.79 63.86
+L 238.78 64.83
+L 239.76 66.25
+L 240.75 68.04
+L 242.72 72.40
+L 246.67 81.76
+L 247.65 83.72
+L 248.64 85.39
+L 249.63 86.71
+L 250.61 87.65
+L 251.60 88.16
+L 252.59 88.29
+L 253.57 87.95
+L 254.56 87.21
+L 254.56 87.21
+" clip-path="url(#p036dc08656)" style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #e69f00; stroke-width: 1.1"/>
+</g>
+<g id="line2d_15">
+<path d="M 57.28 63.29
+L 58.26 64.40
+L 59.25 63.26
+L 62.21 57.37
+L 63.20 56.15
+L 64.18 55.45
+L 65.17 55.23
+L 66.15 55.58
+L 67.14 56.56
+L 77.01 69.24
+L 87.86 83.45
+L 96.73 95.22
+L 98.71 98.03
+L 111.53 114.88
+L 112.52 115.98
+L 113.50 116.15
+L 114.49 115.93
+L 115.48 115.51
+L 116.46 114.87
+L 117.45 113.96
+L 118.43 112.77
+L 119.42 111.31
+L 120.41 109.60
+L 123.37 103.63
+L 128.30 93.77
+L 132.24 85.85
+L 133.23 85.12
+L 134.22 85.05
+L 135.20 85.42
+L 136.19 86.25
+L 138.16 88.77
+L 147.04 100.44
+L 154.93 111.13
+L 155.92 111.75
+L 156.90 110.21
+L 162.82 98.20
+L 167.76 88.05
+L 168.74 86.86
+L 169.73 87.23
+L 170.71 88.33
+L 174.66 93.63
+L 185.51 108.09
+L 189.46 113.44
+L 192.42 117.89
+L 208.20 139.75
+L 210.17 142.20
+L 216.09 150.28
+L 217.08 149.29
+L 219.05 145.63
+L 225.95 132.00
+L 234.83 113.78
+L 248.64 85.52
+L 249.63 83.77
+L 250.61 84.31
+L 252.59 86.94
+L 253.57 87.84
+L 254.56 88.11
+L 254.56 88.11
+" clip-path="url(#p036dc08656)" style="fill: none; stroke: #0072b2; stroke-width: 2.4; stroke-linecap: square"/>
+</g>
+<g id="patch_3">
+<path d="M 57.28 162.19
+L 57.28 48.68
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g id="patch_4">
+<path d="M 57.28 162.19
+L 254.56 162.19
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g id="line2d_16">
+<path d="M 57.28 63.69
+L 59.25 63.69
+L 60.24 61.21
+L 61.22 59.72
+L 62.21 57.74
+L 64.18 54.76
+L 65.17 55.25
+L 66.15 56.25
+L 67.14 55.25
+L 68.13 57.74
+L 69.11 59.72
+L 70.10 59.72
+L 71.09 60.71
+L 72.07 63.20
+L 73.06 64.69
+L 74.05 65.18
+L 75.03 67.17
+L 76.02 67.17
+L 77.01 69.15
+L 77.99 70.64
+L 78.98 71.64
+L 79.96 74.12
+L 80.95 74.61
+L 81.94 74.61
+L 82.92 76.10
+L 83.91 77.10
+L 84.90 80.08
+L 85.88 80.57
+L 86.87 82.06
+L 87.86 85.04
+L 88.84 85.54
+L 89.83 85.54
+L 90.82 87.03
+L 91.80 87.52
+L 92.79 90.50
+L 93.77 90.00
+L 94.76 92.49
+L 95.75 93.98
+L 96.73 94.97
+L 97.72 96.46
+L 98.71 98.44
+L 99.69 99.44
+L 100.68 100.93
+L 101.67 101.42
+L 102.65 102.42
+L 103.64 104.40
+L 104.62 105.89
+L 106.60 107.88
+L 108.57 111.85
+L 110.54 113.84
+L 112.52 116.81
+L 113.50 117.31
+L 114.49 115.82
+L 115.48 116.81
+L 116.46 115.82
+L 117.45 114.33
+L 118.43 113.34
+L 119.42 111.85
+L 120.41 108.87
+L 121.39 108.37
+L 122.38 105.40
+L 124.35 101.42
+L 125.34 100.43
+L 126.33 98.94
+L 128.30 93.98
+L 129.29 90.50
+L 130.27 90.50
+L 131.26 88.02
+L 132.24 86.53
+L 133.23 83.55
+L 134.22 85.04
+L 135.20 86.03
+L 136.19 85.54
+L 137.18 87.52
+L 138.16 87.52
+L 139.15 91.00
+L 140.14 92.49
+L 141.12 92.49
+L 142.11 94.97
+L 146.05 98.94
+L 147.04 100.93
+L 148.03 101.92
+L 149.01 100.43
+L 150.99 106.39
+L 151.97 107.88
+L 152.96 108.37
+L 153.95 110.36
+L 155.92 112.35
+L 156.90 110.36
+L 157.89 108.87
+L 158.88 106.39
+L 160.85 102.42
+L 161.84 99.93
+L 162.82 98.44
+L 163.81 95.47
+L 165.78 91.49
+L 166.77 90.50
+L 167.76 88.02
+L 168.74 87.03
+L 169.73 87.03
+L 170.71 88.52
+L 171.70 91.00
+L 172.69 91.49
+L 173.67 91.49
+L 174.66 94.47
+L 175.65 95.47
+L 176.63 97.45
+L 177.62 97.45
+L 178.61 98.94
+L 179.59 99.44
+L 180.58 99.44
+L 181.57 102.42
+L 182.55 103.91
+L 183.54 106.39
+L 184.52 106.39
+L 185.51 108.37
+L 186.50 107.88
+L 187.48 110.86
+L 188.47 112.35
+L 189.46 112.84
+L 190.44 115.82
+L 191.43 116.81
+L 192.42 118.80
+L 193.40 119.30
+L 194.39 120.79
+L 195.37 121.78
+L 197.35 124.76
+L 198.33 125.25
+L 199.32 127.24
+L 200.31 128.23
+L 201.29 128.23
+L 202.28 132.20
+L 203.27 131.71
+L 204.25 134.69
+L 205.24 136.18
+L 206.23 137.17
+L 207.21 138.66
+L 208.20 140.64
+L 209.18 140.15
+L 210.17 141.64
+L 211.16 144.62
+L 212.14 146.10
+L 213.13 145.61
+L 214.12 148.59
+L 215.10 149.08
+L 216.09 150.57
+L 217.08 147.59
+L 218.06 147.59
+L 219.05 145.11
+L 220.04 144.62
+L 221.02 141.14
+L 222.01 140.64
+L 222.99 137.67
+L 223.98 136.18
+L 226.94 130.22
+L 227.93 127.74
+L 228.91 126.25
+L 229.90 122.77
+L 231.87 120.79
+L 233.84 116.81
+L 235.82 111.85
+L 236.80 110.36
+L 237.79 108.37
+L 238.78 105.89
+L 240.75 101.92
+L 241.74 100.43
+L 242.72 96.96
+L 243.71 94.97
+L 244.70 94.97
+L 245.68 91.49
+L 247.65 88.52
+L 249.63 83.55
+L 250.61 84.54
+L 251.60 86.53
+L 252.59 87.03
+L 253.57 87.03
+L 254.56 88.02
+L 254.56 88.02
+" clip-path="url(#p036dc08656)" style="fill: none; stroke: #222222; stroke-width: 0.8; stroke-linecap: square"/>
+</g>
+<g id="text_16">
+<text style="font-weight: 700; font-size: 10px; text-anchor: end" x="53.33" y="44.00">a</text>
+</g>
+<g id="text_17">
+<text style="font-size: 9px; text-anchor: start" x="57.28" y="42.68">Calibrated model tracks the measured joint</text>
+</g>
+</g>
+<g id="axes_2">
+<g id="patch_5">
+<path d="M 331.32 162.19
+L 477.45 162.19
+L 477.45 48.68
+L 331.32 48.68
+z
+" style="fill: #ffffff"/>
+</g>
+<g id="line2d_17">
+<path d="M 335.01 60.03
+L 429.36 60.03
+" clip-path="url(#p9ebfe4d3f6)" style="fill: none; stroke: #cccccc; stroke-linecap: square"/>
+</g>
+<g id="line2d_18">
+<path d="M 335.06 78.95
+L 464.17 78.95
+" clip-path="url(#p9ebfe4d3f6)" style="fill: none; stroke: #cccccc; stroke-linecap: square"/>
+</g>
+<g id="line2d_19">
+<path d="M 335.16 97.87
+L 461.59 97.87
+" clip-path="url(#p9ebfe4d3f6)" style="fill: none; stroke: #cccccc; stroke-linecap: square"/>
+</g>
+<g id="line2d_20">
+<path d="M 335.10 116.79
+L 404.19 116.79
+" clip-path="url(#p9ebfe4d3f6)" style="fill: none; stroke: #cccccc; stroke-linecap: square"/>
+</g>
+<g id="line2d_21">
+<path d="M 335.10 135.71
+L 378.69 135.71
+" clip-path="url(#p9ebfe4d3f6)" style="fill: none; stroke: #cccccc; stroke-linecap: square"/>
+</g>
+<g id="matplotlib.axis_3">
+<g id="xtick_10">
+<g id="line2d_22">
+<g>
+<use xlink:href="#mb0462bf7db" x="331.32" y="162.19" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_18">
+<text style="font-size: 7px; text-anchor: middle" x="331.32" y="174.51">0</text>
+</g>
+</g>
+<g id="xtick_11">
+<g id="line2d_23">
+<g>
+<use xlink:href="#mb0462bf7db" x="363.13" y="162.19" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_19">
+<text style="font-size: 7px; text-anchor: middle" x="363.13" y="174.51">1</text>
+</g>
+</g>
+<g id="xtick_12">
+<g id="line2d_24">
+<g>
+<use xlink:href="#mb0462bf7db" x="394.95" y="162.19" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_20">
+<text style="font-size: 7px; text-anchor: middle" x="394.95" y="174.51">2</text>
+</g>
+</g>
+<g id="xtick_13">
+<g id="line2d_25">
+<g>
+<use xlink:href="#mb0462bf7db" x="426.76" y="162.19" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_21">
+<text style="font-size: 7px; text-anchor: middle" x="426.76" y="174.51">3</text>
+</g>
+</g>
+<g id="xtick_14">
+<g id="line2d_26">
+<g>
+<use xlink:href="#mb0462bf7db" x="458.58" y="162.19" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g id="text_22">
+<text style="font-size: 7px; text-anchor: middle" x="458.58" y="174.51">4</text>
+</g>
+</g>
+<g id="text_23">
+<text style="font-size: 9px; text-anchor: middle" x="404.39" y="187.03">RMS error vs measured (deg)</text>
+</g>
+</g>
+<g id="matplotlib.axis_4">
+<g id="ytick_5">
+<g id="line2d_27"/>
+<g id="text_24">
+<text style="font-size: 7px; text-anchor: end" x="327.82" y="62.69">shoulder pan</text>
+</g>
+</g>
+<g id="ytick_6">
+<g id="line2d_28"/>
+<g id="text_25">
+<text style="font-size: 7px; text-anchor: end" x="327.82" y="81.61">shoulder lift</text>
+</g>
+</g>
+<g id="ytick_7">
+<g id="line2d_29"/>
+<g id="text_26">
+<text style="font-size: 7px; text-anchor: end" x="327.82" y="100.53">elbow flex</text>
+</g>
+</g>
+<g id="ytick_8">
+<g id="line2d_30"/>
+<g id="text_27">
+<text style="font-size: 7px; text-anchor: end" x="327.82" y="119.45">wrist flex</text>
+</g>
+</g>
+<g id="ytick_9">
+<g id="line2d_31"/>
+<g id="text_28">
+<text style="font-size: 7px; text-anchor: end" x="327.82" y="138.36">wrist roll</text>
+</g>
+</g>
+</g>
+<g id="patch_6">
+<path d="M 331.32 162.19
+L 477.45 162.19
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g id="PathCollection_1">
+<defs>
+<path id="m48fdca2b2a" d="M -0 3.60
+L 3.60 0
+L 0 -3.60
+L -3.60 -0
+z
+" style="stroke: #e69f00"/>
+</defs>
+<g clip-path="url(#p9ebfe4d3f6)">
+<use xlink:href="#m48fdca2b2a" x="429.36" y="60.03" style="fill: #e69f00; stroke: #e69f00"/>
+<use xlink:href="#m48fdca2b2a" x="464.17" y="78.95" style="fill: #e69f00; stroke: #e69f00"/>
+<use xlink:href="#m48fdca2b2a" x="461.59" y="97.87" style="fill: #e69f00; stroke: #e69f00"/>
+<use xlink:href="#m48fdca2b2a" x="404.19" y="116.79" style="fill: #e69f00; stroke: #e69f00"/>
+<use xlink:href="#m48fdca2b2a" x="378.69" y="135.71" style="fill: #e69f00; stroke: #e69f00"/>
+</g>
+</g>
+<g id="PathCollection_2">
+<defs>
+<path id="m747826e4a2" d="M 0 2.54
+C 0.67 2.54 1.32 2.28 1.80 1.80
+C 2.28 1.32 2.54 0.67 2.54 0
+C 2.54 -0.67 2.28 -1.32 1.80 -1.80
+C 1.32 -2.28 0.67 -2.54 0 -2.54
+C -0.67 -2.54 -1.32 -2.28 -1.80 -1.80
+C -2.28 -1.32 -2.54 -0.67 -2.54 0
+C -2.54 0.67 -2.28 1.32 -1.80 1.80
+C -1.32 2.28 -0.67 2.54 0 2.54
+z
+" style="stroke: #0072b2"/>
+</defs>
+<g clip-path="url(#p9ebfe4d3f6)">
+<use xlink:href="#m747826e4a2" x="335.01" y="60.03" style="fill: #0072b2; stroke: #0072b2"/>
+<use xlink:href="#m747826e4a2" x="335.06" y="78.95" style="fill: #0072b2; stroke: #0072b2"/>
+<use xlink:href="#m747826e4a2" x="335.16" y="97.87" style="fill: #0072b2; stroke: #0072b2"/>
+<use xlink:href="#m747826e4a2" x="335.10" y="116.79" style="fill: #0072b2; stroke: #0072b2"/>
+<use xlink:href="#m747826e4a2" x="335.10" y="135.71" style="fill: #0072b2; stroke: #0072b2"/>
+</g>
+</g>
+<g id="text_29">
+<text style="font-size: 8px; text-anchor: start; fill: #0072b2" x="331.32" y="156.70">calibrated mean 0.12° (true parameters 0.12°)</text>
+</g>
+<g id="text_30">
+<text style="font-weight: 700; font-size: 10px; text-anchor: end" x="328.40" y="44.00">b</text>
+</g>
+<g id="text_31">
+<text style="font-size: 9px; text-anchor: start" x="331.32" y="42.68">Error falls 12–35× on every joint</text>
+</g>
+</g>
+<g id="legend_1">
+<g id="line2d_32">
+<path d="M 10.4 13.67
+L 20 13.67
+L 29.6 13.67
+" style="fill: none; stroke: #222222; stroke-linecap: square"/>
+</g>
+<g id="text_32">
+<text style="font-size: 8px; text-anchor: start" x="36" y="16.47">measured</text>
+</g>
+<g id="line2d_33">
+<path d="M 87.16 13.67
+L 96.76 13.67
+L 106.36 13.67
+" style="fill: none; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #e69f00; stroke-width: 1.1"/>
+<defs>
+<path id="m308899ec7a" d="M -0 3.53
+L 3.53 0
+L 0 -3.53
+L -3.53 -0
+z
+" style="stroke: #e69f00; stroke-linejoin: miter"/>
+</defs>
+<g>
+<use xlink:href="#m308899ec7a" x="96.76" y="13.67" style="fill: #e69f00; stroke: #e69f00; stroke-linejoin: miter"/>
+</g>
+</g>
+<g id="text_33">
+<text style="font-size: 8px; text-anchor: start" x="112.76" y="16.47">simulated, default</text>
+</g>
+<g id="line2d_34">
+<path d="M 196.71 13.67
+L 206.31 13.67
+L 215.91 13.67
+" style="fill: none; stroke: #0072b2; stroke-width: 2.4; stroke-linecap: square"/>
+<defs>
+<path id="m784a8423b5" d="M 0 2.5
+C 0.66 2.5 1.29 2.23 1.76 1.76
+C 2.23 1.29 2.5 0.66 2.5 0
+C 2.5 -0.66 2.23 -1.29 1.76 -1.76
+C 1.29 -2.23 0.66 -2.5 0 -2.5
+C -0.66 -2.5 -1.29 -2.23 -1.76 -1.76
+C -2.23 -1.29 -2.5 -0.66 -2.5 0
+C -2.5 0.66 -2.23 1.29 -1.76 1.76
+C -1.29 2.23 -0.66 2.5 0 2.5
+z
+" style="stroke: #0072b2"/>
+</defs>
+<g>
+<use xlink:href="#m784a8423b5" x="206.31" y="13.67" style="fill: #0072b2; stroke: #0072b2"/>
+</g>
+</g>
+<g id="text_34">
+<text style="font-size: 8px; text-anchor: start" x="222.31" y="16.47">simulated, calibrated</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="p036dc08656">
+<rect x="57.28" y="48.68" width="197.28" height="113.51"/>
+</clipPath>
+<clipPath id="p9ebfe4d3f6">
+<rect x="331.32" y="48.68" width="146.13" height="113.51"/>
+</clipPath>
+</defs>
+</svg>
