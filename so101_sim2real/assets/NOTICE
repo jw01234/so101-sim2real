@@ -1,0 +1,15 @@
+so101.xml in this folder is derived from the SO-101 description in MuJoCo Menagerie:
+
+  https://github.com/google-deepmind/mujoco_menagerie/tree/main/robotstudio_so101
+  commit 526cc497b73413ecd990200b926be9357c6e6b26
+
+which is itself derived from The Robot Studio SO-ARM100 repository. The original is
+licensed under the Apache License 2.0 (see LICENSE-APACHE-2.0 in this folder).
+
+Changes made here:
+- Removed all mesh assets and mesh geoms; replaced them with non-colliding boxes for display.
+- Removed collision geometry and the wrist camera; contacts are not simulated.
+- Replaced the 12 g camera mount mesh with a small explicit inertia near the camera board.
+- Set the timestep to 2 ms.
+- Body inertial properties, joint axes, joint ranges, the sts3215 default class and the
+  actuators are unchanged.
